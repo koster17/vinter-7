@@ -1,0 +1,46 @@
+._actions_euvm5_1 {
+    display: flex;
+    gap: 24px;
+}
+
+@media (max-width:799px){
+    ._actions_euvm5_1 {
+        flex-direction: column;
+        width: 100%;
+        max-width: 340px;
+    }
+
+    ._actions_euvm5_1>* {
+        width: 100%;
+    }
+}
+
+._section_t9tbb_1 h2 {
+    margin-bottom: 24px;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 48px;
+}
+
+._section_t9tbb_1 svg {
+    perspective: 1200px;
+    width: 866px;
+}
+
+._section_t9tbb_1 ._subtitle_t9tbb_12 {
+    margin: 0;
+    max-width: 960px;
+}
+
+@media only screen and (max-width: 590px){
+    ._section_t9tbb_1 h2 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    ._section_t9tbb_1 svg {
+        width: 200%;
+        margin-inline-start: -50%;
+    }
+}

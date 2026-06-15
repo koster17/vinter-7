@@ -1,0 +1,1 @@
+import{r as n}from"./index-CS0d-kUk.js";const i=e=>{const t=n.useRef(e);n.useEffect(()=>{t.current=e},[e]),n.useEffect(()=>{if(typeof window>"u")return;const r=s=>{t.current(s)};return r(),window.addEventListener("resize",r),()=>{window.removeEventListener("resize",r)}},[])};export{i as u};

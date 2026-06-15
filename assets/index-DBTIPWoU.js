@@ -1,0 +1,1 @@
+import{c as e}from"./index-CcfOLPv9.js";import{r as t}from"./index-CS0d-kUk.js";import{c as i}from"./i18n-BgVzH_Jj.js";const r="_flip_eev77_1",l={flip:r};function m({children:s}){const o=i()==="rtl";return t.isValidElement(s)?t.cloneElement(s,{className:e(s.props.className,o&&l.flip)}):s}export{m as F};

@@ -1,0 +1,1 @@
+import{r as e}from"./index-CS0d-kUk.js";function n(){return()=>{}}function u(){return e.useSyncExternalStore(n,()=>!0,()=>!1)}function o({children:r,fallback:t=null}){return u()?r():t}export{o as C,u};

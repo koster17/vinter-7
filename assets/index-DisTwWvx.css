@@ -1,0 +1,214 @@
+@keyframes _rotating_6uubw_1{
+    0% {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes _shimmer_6uubw_1{
+    to {
+        transform: translate(100%);
+    }
+}
+
+._ring_6uubw_17 {
+    animation: _rotating_6uubw_1 1s ease-in-out infinite;
+}
+
+._daisy_6uubw_21 {
+    animation: _rotating_6uubw_1 1s steps(12,end) infinite;
+}
+
+@keyframes _rotating_2yhrd_1{
+    0% {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes _shimmer_2yhrd_1{
+    to {
+        transform: translate(100%);
+    }
+}
+
+._button_2yhrd_17 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 1px solid;
+    padding: 10px 16px;
+    width: fit-content;
+    font-size: 16px;
+    line-height: 24px;
+    background: transparent;
+    font-weight: 500;
+    border-radius: 8px;
+    -webkit-user-select: none;
+    user-select: none;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+    transition-property: border-color,color,opacity;
+    opacity: 100%;
+    outline-offset: 0;
+    font-family: var(--font-family);
+    z-index: 0;
+}
+
+._button_2yhrd_17:before {
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    top: -1px;
+    right: -1px;
+    bottom: -1px;
+    left: -1px;
+    z-index: -1;
+}
+
+._button_2yhrd_17:after {
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    top: -1px;
+    right: -1px;
+    bottom: -1px;
+    left: -1px;
+    transition: background .2s ease-in-out;
+}
+
+._button_2yhrd_17:disabled {
+    cursor: not-allowed;
+}
+
+._button_2yhrd_17:not(:disabled):hover:after {
+    background: #ffffff14;
+}
+
+._button_2yhrd_17:not(:disabled):active:after {
+    background: #ffffff29;
+}
+
+._button_2yhrd_17:not(:disabled):focus-visible {
+    outline: 2px solid #af9eff;
+}
+
+._button_2yhrd_17._loading_2yhrd_67 {
+    pointer-events: none;
+    opacity: 60%;
+}
+
+._button_2yhrd_17._loading_2yhrd_67 ._spinner_2yhrd_71 {
+    position: absolute;
+}
+
+._button_2yhrd_17._loading_2yhrd_67 ._spinner_2yhrd_71~* {
+    visibility: hidden;
+}
+
+._button_2yhrd_17._large_2yhrd_77 {
+    padding: 16px 32px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    border-radius: 12px;
+}
+
+._button_2yhrd_17._small_2yhrd_84 {
+    padding: 8px 16px;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+._button_2yhrd_17._primary_2yhrd_89 {
+    color: #f7f8f8;
+    position: relative;
+    border-color: #ffffff24;
+}
+
+._button_2yhrd_17._primary_2yhrd_89:before {
+    background: linear-gradient(90deg,#6b47f7 7.35%,#7f46ff 112.43%);
+}
+
+._button_2yhrd_17._gradient_2yhrd_97 {
+    color: #e5e1ec;
+    border-color: #ffffff29;
+}
+
+._button_2yhrd_17._gradient_2yhrd_97:before {
+    background: linear-gradient(90.09deg,#111a3c33 5.32%,#654eaf33 114.11%),linear-gradient(0deg,#efefef0a,#efefef0a),#1b233933;
+}
+
+._button_2yhrd_17._secondary_2yhrd_104 {
+    color: #6139f6;
+    border-color: #6139f6;
+    background: transparent;
+}
+
+._button_2yhrd_17._secondary_2yhrd_104:not(:disabled):hover:after {
+    background: #5d34f214;
+}
+
+._button_2yhrd_17._secondary_2yhrd_104:not(:disabled):active:after {
+    background: #5d34f229;
+}
+
+._button_2yhrd_17._outline_2yhrd_115 {
+    color: var(--text-color-title);
+    border-color: #5f5d67;
+}
+
+._button_2yhrd_17._plain_2yhrd_119 {
+    color: #f7f8f8;
+    border-color: #928f9a;
+}
+
+._button_2yhrd_17._plain_2yhrd_119:not(:disabled):hover {
+    background: #f7f8f814;
+}
+
+._button_2yhrd_17._plain_2yhrd_119:not(:disabled):active {
+    background: #f7f8f81f;
+}
+
+._button_2yhrd_17 ._children_2yhrd_129 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+._button_2yhrd_17 ._children_2yhrd_129>:not(:first-child) {
+    margin-inline-start: 12px;
+}
+
+@media only screen and (max-width: 590px){
+    ._button_2yhrd_17 {
+        padding: 8px 14px;
+        width: unset;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    ._button_2yhrd_17._small_2yhrd_84 {
+        padding: 4px 12px;
+        font-size: 14px;
+        line-height: 20px;
+        border-radius: 8px;
+    }
+
+    ._button_2yhrd_17._large_2yhrd_77 {
+        padding: 10px 16px;
+        font-size: 16px;
+        line-height: 24px;
+        border-radius: 8px;
+    }
+}

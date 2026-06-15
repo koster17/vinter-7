@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-D33ENi_m.js";import{s as t}from"./index.module-B3dx3jZS.js";import{O as o}from"./index-DZ4RV9FB.js";import"./index-CS0d-kUk.js";const i=()=>s.jsx("div",{className:t.page,children:s.jsx(o,{})});export{i as default};
